@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Add file previews to chat",
+    "description": "Adds an Add to chat action to the right-click menu of selected text in file previews and to the right-click menu of file tabs. Selected text is inserted into the current conversation draft as a Markdown quote; a file tab inserts the file as an @ reference. Neither action sends the message. Disabled when the target conversation cannot accept input."
+  }
+}

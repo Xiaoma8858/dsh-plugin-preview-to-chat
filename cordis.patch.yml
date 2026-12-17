@@ -1,0 +1,3 @@
+- insert:
+    - id: preview-to-chat
+      name: '@local/dsh-preview-to-chat'
